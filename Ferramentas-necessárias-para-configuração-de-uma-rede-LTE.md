@@ -4,8 +4,8 @@ Para USRP B200/B210, você precisará utilizar uma antena.
 
 Neste guia, utilizamos as seguintes ferramentas:
 
-PC i7 com Ubuntu 22.04 (jammy)
-USRP B200 com USB 3.0
-Smartphone Motorola Mogo G
-Cartão SIM opencells
-Antenas de RF
+* PC i7 com Ubuntu 22.04 (jammy)
+* USRP B200 com USB 3.0
+* Smartphone Motorola Mogo G
+* Cartão SIM opencells
+* Antenas de RF
