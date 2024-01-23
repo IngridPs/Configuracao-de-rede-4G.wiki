@@ -8,5 +8,5 @@ Neste guia, utilizamos as seguintes ferramentas:
 * USRP B200 com USB 3.0
 * Smartphone Motorola Mogo G
 * Cartão SIM
-> Neste tutorial foi utilizado um cartão SIM da opencells
+* *  Neste tutorial foi utilizado um cartão SIM da opencells
 * Antenas de RF
