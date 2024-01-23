@@ -7,5 +7,6 @@ Neste guia, utilizamos as seguintes ferramentas:
 * PC i7 com Ubuntu 22.04 (jammy)
 * USRP B200 com USB 3.0
 * Smartphone Motorola Mogo G
-* Cartão SIM opencells
+* Cartão SIM
+** Neste tutorial foi utilizado um cartão SIM da opencells
 * Antenas de RF
