@@ -22,6 +22,23 @@ Instalações disponíveis para outras distribuições.
 
 Obs: essa foi a opção utilizada na execução dos testes deste tutorial.
 
-### Instale as dependências necessárias
+Instale as dependências necessárias:
+
+Ubuntu: 
+
+> sudo apt-get install build-essential cmake libfftw3-dev libmbedtls-dev libboost-program-options-dev libconfig++-dev libsctp-dev
+
+Baixe e construa srsRAN_4G
+
+> git clone https://github.com/srsRAN/srsRAN_4G.git
+cd srsRAN_4G
+mkdir build
+cd build
+cmake ../
+make
+make test
+
+
+
 
 
