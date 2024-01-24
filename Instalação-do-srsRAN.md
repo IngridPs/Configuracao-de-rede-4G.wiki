@@ -36,7 +36,12 @@ mkdir build\
 cd build\
 cmake ../\
 make\
-make test\
+make test
+
+Instale srsRAN_4G:
+
+> sudo make install
+srsran_install_configs.sh user
 
 
 
