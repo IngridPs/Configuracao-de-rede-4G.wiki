@@ -10,11 +10,18 @@ O srsRAN 4G pode ser instalado usando pacotes no Ubuntu:
 sudo apt-get update\
 sudo apt-get install srsran -y
 
-Instalações de pacotes também estão disponíveis para outras distribuições.
+Instalações disponíveis para outras distribuições.
 
 * [openSUSE](https://software.opensuse.org/package/srsRAN?search_term=srsran)
 
 * [Arco Linux](https://www.archlinux.org/packages/?q=srsRAN)
 
 * [Debian (Pop OS, Mint, etc.)](https://packages.debian.org/search?suite=default&section=all&arch=any&searchon=names&keywords=srsRAN)
+
+### Instalação da fonte
+
+Obs: essa foi a opção utilizada na execução dos testes deste tutorial.
+
+### Instale as dependências necessárias
+
 
