@@ -41,7 +41,8 @@ make test
 Instale srsRAN_4G:
 
 > sudo make install\
-srsran_install_configs.sh user
+srsran_install_configs.sh user\
+sudo ldconfig
 
 
 
