@@ -30,13 +30,13 @@ Ubuntu:
 
 Baixe e construa srsRAN_4G
 
-> git clone https://github.com/srsRAN/srsRAN_4G.git
-cd srsRAN_4G
-mkdir build
-cd build
-cmake ../
-make
-make test
+> git clone https://github.com/srsRAN/srsRAN_4G.git\
+cd srsRAN_4G\
+mkdir build\
+cd build\
+cmake ../\
+make\
+make test\
 
 
 
