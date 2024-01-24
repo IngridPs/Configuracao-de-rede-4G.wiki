@@ -40,7 +40,7 @@ make test
 
 Instale srsRAN_4G:
 
-> sudo make install
+> sudo make install\
 srsran_install_configs.sh user
 
 
