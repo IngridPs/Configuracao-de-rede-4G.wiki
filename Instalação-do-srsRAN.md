@@ -12,9 +12,9 @@ sudo apt-get install srsran -y
 
 Instalações de pacotes também estão disponíveis para outras distribuições.
 
-[openSUSE](https://software.opensuse.org/package/srsRAN?search_term=srsran)
+* [openSUSE](https://software.opensuse.org/package/srsRAN?search_term=srsran)
 
-[Arco Linux](https://www.archlinux.org/packages/?q=srsRAN)
+* [Arco Linux](https://www.archlinux.org/packages/?q=srsRAN)
 
-[Debian (Pop OS, Mint, etc.)](https://packages.debian.org/search?suite=default&section=all&arch=any&searchon=names&keywords=srsRAN)
+* [Debian (Pop OS, Mint, etc.)](https://packages.debian.org/search?suite=default&section=all&arch=any&searchon=names&keywords=srsRAN)
 
