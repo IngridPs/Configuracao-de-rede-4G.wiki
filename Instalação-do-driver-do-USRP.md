@@ -44,5 +44,6 @@ Após isso, execute novamente os comandos:
 
 > $ sudo uhd_usrp_probe 
 
+Após obter êxito ao realizar o último comando, você pode prosseguir para o próximo passo: instalação do srsRAN.
 
 
