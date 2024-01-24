@@ -4,8 +4,17 @@ Para configurar e gerenciar a nossa rede LTE, utilizaremos o srsRAN, um projeto 
 
 ### Instalação do pacote
 
-O conjunto de software srsRAN 4G pode ser instalado usando pacotes no Ubuntu:
+O srsRAN 4G pode ser instalado usando pacotes no Ubuntu:
 
 > sudo add-apt-repository ppa:softwareradiosystems/srsran\
 sudo apt-get update\
-sudo apt-get install srsran -y \
+sudo apt-get install srsran -y
+
+Instalações de pacotes também estão disponíveis para outras distribuições.
+
+[openSUSE](https://software.opensuse.org/package/srsRAN?search_term=srsran)
+
+[Arco Linux](https://www.archlinux.org/packages/?q=srsRAN)
+
+[Debian (Pop OS, Mint, etc.)](https://packages.debian.org/search?suite=default&section=all&arch=any&searchon=names&keywords=srsRAN)
+
