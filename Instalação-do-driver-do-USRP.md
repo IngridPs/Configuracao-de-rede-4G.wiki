@@ -13,5 +13,12 @@ A fonte UHD é armazenada em um repositório git. Para baixá-lo, execute o coma
 > $ git clone https://github.com/EttusResearch/uhd.git
 
 ### Instruções de construção e instalação
-
+> cd uhd/host
+mkdir build
+cd build 
+cmake ../ 
+make 	
+sudo make install
+sudo ldconfig 
+sudo uhd_usrp_probe
 
