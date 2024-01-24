@@ -13,12 +13,36 @@ A fonte UHD é armazenada em um repositório git. Para baixá-lo, execute o coma
 > $ git clone https://github.com/EttusResearch/uhd.git
 
 ### Instruções de construção e instalação
-> cd uhd/host
-mkdir build
-cd build 
-cmake ../ 
-make 	
-sudo make install
-sudo ldconfig 
-sudo uhd_usrp_probe
+
+Execute os comandos abaixo para construir e instalar o UHD em seu PC.
+
+> $ cd uhd/host
+
+> $ mkdir build
+
+> $ cd build
+
+> $ cmake../
+
+> $ make 	
+
+> $ sudo make install
+
+> $ sudo ldconfig\
+
+Para visualizar as informações técnicas e configurações do seu equipamento de rádio, execute o comando abaixo:
+
+> $ sudo uhd_usrp_probe\
+
+Caso ocorra um erro dado pela falta de imagem FPGA, você pode executar o seguinte comando para baixar e utilizar imagens pré-construídas:
+
+> $ sudo /usr/local/lib/uhd/utils/uhd_images_downloader.py\
+
+Após isso, execute novamente os comandos:
+    
+> $ sudo ldconfig 
+
+> $ sudo uhd_usrp_probe 
+
+
 
