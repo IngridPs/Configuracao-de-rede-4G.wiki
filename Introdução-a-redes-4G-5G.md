@@ -22,6 +22,7 @@ As redes móveis 4G e 5G são sistemas complexos que permitem comunicação sem 
 - **Comunicação UE-gNodeB:** Além de MIMO, o 5G utiliza tecnologias como beamforming para direcionar os sinais de rádio de forma mais eficiente e aumentar a capacidade da rede.
 - **Conectividade com a Internet e Serviços:** O 5GC suporta uma latência muito baixa e altas velocidades de transferência. Ele permite o fatiamento de rede, o que significa criar partes virtuais da rede para diferentes serviços, garantindo que os requisitos de performance sejam atendidos.
 
+***
 Em suma, as redes 4G e 5G são estruturas complexas que se baseiam em uma série de tecnologias avançadas para fornecer comunicação sem fio rápida e confiável. A evolução de 4G para 5G traz melhorias significativas em termos de velocidade, capacidade, e eficiência, permitindo novas aplicações e serviços.
 
 [Próximo passo -> Configuração do SIM Card](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Configura%C3%A7%C3%A3o-do-SIM-card)
