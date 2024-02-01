@@ -1,6 +1,6 @@
 Após criar a máscara para a sua rede, você pode executar os binários do srsRAN: 
 
-> srsepc
+> srsepc\
 > srsenb
 
 Obs: execute os arquivos em abas diferentes.
