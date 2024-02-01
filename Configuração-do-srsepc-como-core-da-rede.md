@@ -49,4 +49,4 @@ Os arquivos descritos abaixo estão na pasta .config/srsran/
 ![image](https://github.com/IngridPs/Configuracao-de-rede-4G/assets/71459442/b105aa54-3e6c-4ada-bc60-73d8a8d4893c)
 
 
-
+[Próximo passo](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Cria%C3%A7%C3%A3o-de-m%C3%A1scara-para-usar-a-rede)
