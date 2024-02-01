@@ -46,4 +46,5 @@ Após isso, execute novamente os comandos:
 
 Após obter êxito ao realizar o último comando, você pode prosseguir para o próximo passo: instalação do srsRAN.
 
+Feito isso, prossiga para o [próximo passo](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Instala%C3%A7%C3%A3o-do-srsRAN)
 
