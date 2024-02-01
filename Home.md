@@ -35,8 +35,4 @@ Pronto para começar? Vá para a primeira etapa do tutorial e siga as instruçõ
 
 Boa sorte na criação da sua própria rede 4G com o srsRAN! Explore, experimente e divirta-se enquanto aprende sobre as tecnologias de próxima geração de telecomunicações.
 
-[Inserir Link para a Etapa 1: Instalação e Configuração do srsRAN]
-
---- 
-
-Lembre-se de inserir links para as etapas subsequentes à medida que você cria cada uma delas e de personalizar o tutorial de acordo com sua preferência e necessidades específicas.
+[Comece por aqui](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Introdu%C3%A7%C3%A3o-a-redes-4G-5G)
