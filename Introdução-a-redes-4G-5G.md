@@ -24,4 +24,4 @@ As redes móveis 4G e 5G são sistemas complexos que permitem comunicação sem 
 
 Em suma, as redes 4G e 5G são estruturas complexas que se baseiam em uma série de tecnologias avançadas para fornecer comunicação sem fio rápida e confiável. A evolução de 4G para 5G traz melhorias significativas em termos de velocidade, capacidade, e eficiência, permitindo novas aplicações e serviços.
 
-[Vamos lá](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Instala%C3%A7%C3%A3o-do-srsRAN)
+[Próximo passo -> Instalação do srsRAN](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Instala%C3%A7%C3%A3o-do-srsRAN)
