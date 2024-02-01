@@ -16,5 +16,5 @@ Após identificar o nome da sua interface (no nosso caso, eno1), execute o segui
 >  ./srsepc_if_masq.sh + a interface correspondente
 
 
-
+[Próximo passo](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Execu%C3%A7%C3%A3o-dos-bin%C3%A1rios-utilizando-a-rede-configurada-pelo-srsRAN)
 
