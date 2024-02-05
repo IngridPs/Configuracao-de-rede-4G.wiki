@@ -22,17 +22,12 @@ Execute os comandos abaixo para construir e instalar o UHD em seu PC.
 ```
 cd uhd/host
 mkdir build
+cd build
+cmake../
+make 	
+sudo make install
+sudo ldconfig\
 ```
-> $ cd build
-
-> $ cmake../
-
-> $ make 	
-
-> $ sudo make install
-
-> $ sudo ldconfig\
-
 Para visualizar as informações técnicas e configurações do seu equipamento de rádio, execute o comando abaixo:
 
 > $ sudo uhd_usrp_probe\
