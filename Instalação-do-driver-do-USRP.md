@@ -21,9 +21,8 @@ Execute os comandos abaixo para construir e instalar o UHD em seu PC.
 
 ```
 cd uhd/host
+mkdir build
 ```
-> $ mkdir build
-
 > $ cd build
 
 > $ cmake../
