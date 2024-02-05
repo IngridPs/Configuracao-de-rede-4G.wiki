@@ -9,13 +9,19 @@ As redes móveis 4G e 5G são sistemas complexos que permitem comunicação sem 
    1. Componentes do EPC:
       1. MME (Mobility Management Entity):
            * Gerencia as sessões de sinalização e controla a mobilidade dos usuários na rede.
-         Responsável por funções como rastreamento, seleção de gateways e autenticação de usuários.
-      2. SGW (Serving Gateway): Atua como ponto de roteamento e encaminhamento para os dados dos usuários. Responsável pela mobilidade intra-LTE (ou seja, dentro da rede 4G) e interconecta com redes 2G/3G.
-      3. PGW (PDN Gateway): Responsável pela conexão com redes externas, como a Internet ou redes corporativas. Executa a alocação de endereços IP para os dispositivos móveis e lida com a filtragem de pacotes.
-      4. HSS (Home Subscriber Server): Banco de dados central que contém informações sobre os assinantes.
-Inclui dados de autenticação e autorização, perfis de serviços e informações de localização.
-      5. PCRF (Policy and Charging Rules Function): Define políticas de controle de tráfego e tarifação para os usuários.
-Permite a personalização de serviços e planos de dados, gerenciando a qualidade do serviço (QoS).
+           * Responsável por funções como rastreamento, seleção de gateways e autenticação de usuários.
+      2. SGW (Serving Gateway):
+           * Atua como ponto de roteamento e encaminhamento para os dados dos usuários.
+           * Responsável pela mobilidade intra-LTE (ou seja, dentro da rede 4G) e interconecta com redes 2G/3G.
+      3. PGW (PDN Gateway):
+           * Responsável pela conexão com redes externas, como a Internet ou redes corporativas.
+           * Executa a alocação de endereços IP para os dispositivos móveis e lida com a filtragem de pacotes.
+      4. HSS (Home Subscriber Server):
+           * Banco de dados central que contém informações sobre os assinantes.
+           * Inclui dados de autenticação e autorização, perfis de serviços e informações de localização.
+      5. PCRF (Policy and Charging Rules Function):
+           * Define políticas de controle de tráfego e tarifação para os usuários.
+           * Permite a personalização de serviços e planos de dados, gerenciando a qualidade do serviço (QoS).
       
 **Funcionamento:**
 - **Comunicação UE-eNodeB:** Os dispositivos se comunicam com as estações base usando sinais de rádio. A tecnologia MIMO (Multiple Input Multiple Output) é amplamente utilizada para aumentar a velocidade e a eficiência da transmissão.
