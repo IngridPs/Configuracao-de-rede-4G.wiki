@@ -7,7 +7,8 @@ As redes móveis 4G e 5G são sistemas complexos que permitem comunicação sem 
 2. **Estação Base (eNodeB no 4G):** Responsável pela comunicação sem fio com os dispositivos dos usuários. Ela conecta os UE à rede principal.
 3. **EPC (Evolved Packet Core):** Responsável pelo roteamento de dados, autenticação de usuários, e várias outras funções de rede.
    1. Componentes do EPC:
-      1. MME (Mobility Management Entity): Gerencia as sessões de sinalização e controla a mobilidade dos usuários na rede.
+      1. MME (Mobility Management Entity):
+* * * * * * Gerencia as sessões de sinalização e controla a mobilidade dos usuários na rede.
          Responsável por funções como rastreamento, seleção de gateways e autenticação de usuários.
       2. SGW (Serving Gateway): Atua como ponto de roteamento e encaminhamento para os dados dos usuários. Responsável pela mobilidade intra-LTE (ou seja, dentro da rede 4G) e interconecta com redes 2G/3G.
       3. PGW (PDN Gateway): Responsável pela conexão com redes externas, como a Internet ou redes corporativas. Executa a alocação de endereços IP para os dispositivos móveis e lida com a filtragem de pacotes.
