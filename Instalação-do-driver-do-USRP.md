@@ -26,21 +26,25 @@ cd build
 cmake../
 make 	
 sudo make install
-sudo ldconfig\
+sudo ldconfig
 ```
 Para visualizar as informações técnicas e configurações do seu equipamento de rádio, execute o comando abaixo:
 
-> $ sudo uhd_usrp_probe\
+```
+sudo uhd_usrp_probe\
+```
 
 Caso ocorra um erro dado pela falta de imagem FPGA, você pode executar o seguinte comando para baixar e utilizar imagens pré-construídas:
 
-> $ sudo /usr/local/lib/uhd/utils/uhd_images_downloader.py\
-
+```
+sudo /usr/local/lib/uhd/utils/uhd_images_downloader.py\
+```
 Após isso, execute novamente os comandos:
-    
-> $ sudo ldconfig 
 
-> $ sudo uhd_usrp_probe 
+```    
+sudo ldconfig 
+sudo uhd_usrp_probe 
+```
 
 Após obter êxito ao realizar o último comando, você pode prosseguir para o próximo passo: instalação do srsRAN.
 
