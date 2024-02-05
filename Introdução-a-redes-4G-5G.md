@@ -6,7 +6,7 @@ As redes móveis 4G e 5G são sistemas complexos que permitem comunicação sem 
 1. **UE (Equipamento do Usuário):** Dispositivo móvel do usuário, como um smartphone ou tablet.
 2. **Estação Base (eNodeB no 4G):** Responsável pela comunicação sem fio com os dispositivos dos usuários. Ela conecta os UE à rede principal.
 3. **EPC (Evolved Packet Core):** Responsável pelo roteamento de dados, autenticação de usuários, e várias outras funções de rede.
-3. 3. 3. Componentes
+   3. Componentes
 
 **Funcionamento:**
 - **Comunicação UE-eNodeB:** Os dispositivos se comunicam com as estações base usando sinais de rádio. A tecnologia MIMO (Multiple Input Multiple Output) é amplamente utilizada para aumentar a velocidade e a eficiência da transmissão.
