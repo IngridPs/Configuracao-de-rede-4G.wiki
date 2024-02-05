@@ -2,13 +2,15 @@
 
 Para configurar e gerenciar a nossa rede LTE, utilizaremos o srsRAN, um projeto de software de código aberto que oferece um framework de Rádio de Acesso (RAN) para redes celulares. Essa ferramenta fornece uma plataforma de alta performance, modular e personalizável, que nos permitirá desenvolver e testar a rede.
 
-### Instalação do pacote
+1. Instalação do pacote
 
 O srsRAN 4G pode ser instalado usando pacotes no Ubuntu:
 
-> sudo add-apt-repository ppa:softwareradiosystems/srsran\
+```
+sudo add-apt-repository ppa:softwareradiosystems/srsran\
 sudo apt-get update\
 sudo apt-get install srsran -y
+```
 
 Instalações disponíveis para outras distribuições.
 
@@ -18,7 +20,7 @@ Instalações disponíveis para outras distribuições.
 
 * [Debian (Pop OS, Mint, etc.)](https://packages.debian.org/search?suite=default&section=all&arch=any&searchon=names&keywords=srsRAN)
 
-### Instalação da fonte
+2. Instalação da fonte
 
 Obs: essa foi a opção utilizada na execução dos testes deste tutorial.
 
@@ -26,24 +28,29 @@ Instale as dependências necessárias:
 
 Ubuntu: 
 
-> sudo apt-get install build-essential cmake libfftw3-dev libmbedtls-dev libboost-program-options-dev libconfig++-dev libsctp-dev
+```
+sudo apt-get install build-essential cmake libfftw3-dev libmbedtls-dev libboost-program-options-dev libconfig++-dev libsctp-dev
+```
 
 Baixe e construa srsRAN_4G
 
-> git clone https://github.com/srsRAN/srsRAN_4G.git\
-cd srsRAN_4G\
-mkdir build\
-cd build\
-cmake ../\
-make\
+```
+git clone https://github.com/srsRAN/srsRAN_4G.git
+cd srsRAN_4G
+mkdir build
+cd build
+cmake ../
+make
 make test
+```
 
 Instale srsRAN_4G:
 
-> sudo make install\
-srsran_install_configs.sh user\
+```
+sudo make install
+srsran_install_configs.sh user
 sudo ldconfig
-
+```
 
 Feito isso, prossiga para o [próximo passo](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Configura%C3%A7%C3%A3o-do-srsepc-como-core-da-rede)
 
