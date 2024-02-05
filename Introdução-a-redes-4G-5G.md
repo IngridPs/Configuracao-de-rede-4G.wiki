@@ -7,31 +7,15 @@ As redes móveis 4G e 5G são sistemas complexos que permitem comunicação sem 
 2. **Estação Base (eNodeB no 4G):** Responsável pela comunicação sem fio com os dispositivos dos usuários. Ela conecta os UE à rede principal.
 3. **EPC (Evolved Packet Core):** Responsável pelo roteamento de dados, autenticação de usuários, e várias outras funções de rede.
    1. Componentes do EPC:
-      1. MME (Mobility Management Entity):
-
-Gerencia as sessões de sinalização e controla a mobilidade dos usuários na rede.
+      1. MME (Mobility Management Entity): Gerencia as sessões de sinalização e controla a mobilidade dos usuários na rede.
 Responsável por funções como rastreamento, seleção de gateways e autenticação de usuários.
-SGW (Serving Gateway):
-
-Atua como ponto de roteamento e encaminhamento para os dados dos usuários.
-Responsável pela mobilidade intra-LTE (ou seja, dentro da rede 4G) e interconecta com redes 2G/3G.
-PGW (PDN Gateway):
-
-Responsável pela conexão com redes externas, como a Internet ou redes corporativas.
-Executa a alocação de endereços IP para os dispositivos móveis e lida com a filtragem de pacotes.
-HSS (Home Subscriber Server):
-
-Banco de dados central que contém informações sobre os assinantes.
+      2. SGW (Serving Gateway): Atua como ponto de roteamento e encaminhamento para os dados dos usuários. Responsável pela mobilidade intra-LTE (ou seja, dentro da rede 4G) e interconecta com redes 2G/3G.
+      3. PGW (PDN Gateway): Responsável pela conexão com redes externas, como a Internet ou redes corporativas. Executa a alocação de endereços IP para os dispositivos móveis e lida com a filtragem de pacotes.
+      4. HSS (Home Subscriber Server): Banco de dados central que contém informações sobre os assinantes.
 Inclui dados de autenticação e autorização, perfis de serviços e informações de localização.
-PCRF (Policy and Charging Rules Function):
-
-Define políticas de controle de tráfego e tarifação para os usuários.
+      5. PCRF (Policy and Charging Rules Function): Define políticas de controle de tráfego e tarifação para os usuários.
 Permite a personalização de serviços e planos de dados, gerenciando a qualidade do serviço (QoS).
-eNodeB (Evolved Node B):
-
-Não é um componente do EPC em si, mas desempenha um papel crucial na conectividade do usuário.
-Estações base que se conectam diretamente aos dispositivos móveis e se comunicam com o MME e o SGW. 
-
+      
 **Funcionamento:**
 - **Comunicação UE-eNodeB:** Os dispositivos se comunicam com as estações base usando sinais de rádio. A tecnologia MIMO (Multiple Input Multiple Output) é amplamente utilizada para aumentar a velocidade e a eficiência da transmissão.
 - **Conectividade com a Internet:** A EPC conecta as estações base à internet. Ela gerencia sessões de dados, mobilidade do usuário, e acessos à rede.
