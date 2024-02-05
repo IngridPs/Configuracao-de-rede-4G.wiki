@@ -5,3 +5,5 @@ APN, que significa "Access Point Name" (Nome do Ponto de Acesso), é um termo us
 Quando você usa dados móveis em seu telefone, a APN define o caminho para a conexão de rede. Ela inclui informações como o nome da rede, o endereço do gateway através do qual o telefone se conecta à Internet, e possíveis restrições de segurança. Cada operadora de telefonia móvel tem seu próprio APN, e frequentemente oferece diferentes APNs para diferentes tipos de serviços - como um para acesso à Internet regular e outro para serviços de mensagens multimídia (MMS).
 
 A configuração da APN é essencial para que o dispositivo móvel possa acessar a Internet e enviar ou receber MMS. Em muitos casos, essas configurações são automaticamente carregadas no dispositivo pelo provedor de serviços móveis, mas às vezes podem precisar ser inseridas ou ajustadas manualmente, como no caso de implantação de uma rede.
+
+### Criando uma APN no smartphone MotoG5S
