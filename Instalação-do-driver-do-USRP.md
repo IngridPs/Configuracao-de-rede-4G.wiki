@@ -10,7 +10,9 @@ Siga os seguintes passos:
 
 A fonte UHD é armazenada em um repositório git. Para baixá-lo, execute o comando:
 
-> $ git clone https://github.com/EttusResearch/uhd.git
+```
+git clone https://github.com/EttusResearch/uhd.git
+```
 
 ### Instruções de construção e instalação
 
