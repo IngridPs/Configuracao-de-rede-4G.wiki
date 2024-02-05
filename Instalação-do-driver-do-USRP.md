@@ -4,8 +4,9 @@ Siga os seguintes passos:
 
 ### Instale as dependências
 
-> $ sudo apt-get install autoconf automake build-essential ccache cmake cpufrequtils doxygen ethtool g++ git inetutils-tools libboost-all-dev libncurses5 libncurses5-dev libusb-1.0-0 libusb-1.0-0-dev libusb-dev python3-dev python3-mako python3-numpy python3-requests python3-scipy python3-setuptools python3-ruamel.yaml
-
+```
+sudo apt-get install autoconf automake build-essential ccache cmake cpufrequtils doxygen ethtool g++ git inetutils-tools libboost-all-dev libncurses5 libncurses5-dev libusb-1.0-0 libusb-1.0-0-dev libusb-dev python3-dev python3-mako python3-numpy python3-requests python3-scipy python3-setuptools python3-ruamel.yaml
+```
 ### Obtenha o código-fonte
 
 A fonte UHD é armazenada em um repositório git. Para baixá-lo, execute o comando:
@@ -18,8 +19,9 @@ git clone https://github.com/EttusResearch/uhd.git
 
 Execute os comandos abaixo para construir e instalar o UHD em seu PC.
 
-> $ cd uhd/host
-
+```
+cd uhd/host
+```
 > $ mkdir build
 
 > $ cd build
