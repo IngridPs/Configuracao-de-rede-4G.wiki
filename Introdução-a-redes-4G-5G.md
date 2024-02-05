@@ -26,7 +26,7 @@ As redes móveis 4G e 5G são sistemas complexos que permitem comunicação sem 
 **Funcionamento:**
 - **Comunicação UE-eNodeB:** Os dispositivos se comunicam com as estações base usando sinais de rádio. A tecnologia MIMO (Multiple Input Multiple Output) é amplamente utilizada para aumentar a velocidade e a eficiência da transmissão.
 - **Conectividade com a Internet:** A EPC conecta as estações base à internet. Ela gerencia sessões de dados, mobilidade do usuário, e acessos à rede.
-- ** A Figura 1 ilustra a arquitetura de uma rede 4G.
+- A Figura 1 ilustra a arquitetura de uma rede 4G.
 
 
 ![image](https://github.com/IngridPs/Configuracao-de-rede-4G/assets/71459442/03b5e125-922d-4482-b2a5-5a8118aabeb5)
