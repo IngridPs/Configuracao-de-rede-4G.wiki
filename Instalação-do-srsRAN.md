@@ -2,7 +2,7 @@
 
 Para configurar e gerenciar a nossa rede LTE, utilizaremos o srsRAN, um projeto de software de código aberto que oferece um framework de Rádio de Acesso (RAN) para redes celulares. Essa ferramenta fornece uma plataforma de alta performance, modular e personalizável, que nos permitirá desenvolver e testar a rede.
 
-> Obs: abaixo seguem duas opções de instalação (1 e 2) basta executar somente uma dessas opções para instalar o srsRAN em seu PC. 
+> Obs: abaixo seguem duas opções de instalação (1 e 2) basta executar somente uma dessas opções para instalar o srsRAN em seu PC.\
 > Dica: tente primeiro a instalação disponível no tópico 1. Caso a instalação seja bem-sucedida, ignore o tópico 2.
 
 ***
