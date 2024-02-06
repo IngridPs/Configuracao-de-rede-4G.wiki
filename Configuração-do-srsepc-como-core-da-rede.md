@@ -7,8 +7,6 @@ Nesse contexto, o SRS EPC (Evolved Packet Core) é um componente essencial em um
 
 Para configurar o srsepc como core da sua rede, você precisará editar alguns parâmetros dos arquivos do srsRAN, de acordo com as especificações do seu cartão SIM e seu UE. Abaixo, descreveremos o nome de cada arquivo e o que deve ser modificado.
 
-> Obs: para localizar um arquivo em seu PC, você pode utilizar o comando locate + nome_do_arquivo. Além disso, para fazer a modificação do arquivo, você pode utilizar nano + nome_do_arquivo.
-
 Os arquivos descritos abaixo estão na pasta .config/srsran/
 
 * user_db.csv (HSS)
