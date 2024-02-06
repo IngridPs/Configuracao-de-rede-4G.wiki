@@ -9,8 +9,9 @@ Antes de começar, certifique-se de que possui os seguintes pré-requisitos em v
 * Cartão SIM
 * Smartphone com acesso a 4G
 
-### Passos do Tutorial
-Nosso tutorial é dividido em várias etapas principais:
+### Passos do Tutorial.
+
+Nosso tutorial é dividido nas seguintes etapas:
 
 * [Introdução à redes 4G e 5G](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Introdu%C3%A7%C3%A3o-a-redes-4G-5G)
 * [Ferramentas necessárias](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Ferramentas-necess%C3%A1rias-para-configura%C3%A7%C3%A3o-de-uma-rede-LTE)
