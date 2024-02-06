@@ -6,4 +6,10 @@ Quando você usa dados móveis em seu telefone, a APN define o caminho para a co
 
 A configuração da APN é essencial para que o dispositivo móvel possa acessar a Internet e enviar ou receber MMS. Em muitos casos, essas configurações são automaticamente carregadas no dispositivo pelo provedor de serviços móveis, mas às vezes podem precisar ser inseridas ou ajustadas manualmente, como no caso de implantação de uma rede.
 
-### Criando uma APN no smartphone MotoG5S
+### Criando uma APN
+
+Abaixo, segue links para tutoriais de criação de APN em diferentes dispositivos.
+* [Motorola](https://ajuda.veek.com.br/portal/pt-br/kb/articles/como-configurar-a-apn-do-meu-motorola)
+* [Android](https://ajuda.veek.com.br/portal/pt-br/kb/articles/como-configurar-a-apn-do-meu-android-12-5-2022)
+* [Samsung](https://ajuda.veek.com.br/portal/pt-br/kb/articles/como-configurar-a-apn-do-meu-samsung)
+* [Xiaomi](https://ajuda.veek.com.br/portal/pt-br/kb/articles/como-configurar-a-apn-do-meu-xiaomi)
