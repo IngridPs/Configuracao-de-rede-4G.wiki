@@ -29,6 +29,8 @@ No próximo passo, serão mencionadas siglas que podem não ser do seu conhecime
   * O IMEI (International Mobile Equipment Identity) é um número único que identifica cada dispositivo móvel, como um smartphone ou tablet, que utiliza redes celulares. Cada aparelho possui um IMEI exclusivo, que é utilizado globalmente para identificar o dispositivo. O IMEI geralmente consiste em 15 dígitos e é atribuído pelo fabricante do dispositivo.
   * Exemplo de IMEI: 86 543210 987654 3
 
+> Essa informação é referente ao slot em que você inserir o cartão SIM em seu dispositivo. Para identificar o IMEI do seu dispositivo, vá em configurações e pesquise por "IMEI". Sua busca retornará o IMEI correspondente a cada slot do seu dispositivo. 
+
 Agora, podemos iniciar as configurações dos arquivos.
 
 ### Configuração dos arquivos do srsRAN
