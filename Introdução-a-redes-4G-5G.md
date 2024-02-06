@@ -47,4 +47,4 @@ Figura 1. Fonte: Hussain et al. 2019
 ***
 Em suma, as redes 4G e 5G são estruturas complexas que se baseiam em uma série de tecnologias avançadas para fornecer comunicação sem fio rápida e confiável. A evolução de 4G para 5G traz melhorias significativas em termos de velocidade, capacidade, e eficiência, permitindo novas aplicações e serviços.
 
-[Próximo passo -> Ferramenats necessárias](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Ferramentas-necess%C3%A1rias-para-configura%C3%A7%C3%A3o-de-uma-rede-LTE)
+[Próximo passo -> Ferramentas necessárias](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Ferramentas-necess%C3%A1rias-para-configura%C3%A7%C3%A3o-de-uma-rede-LTE)
