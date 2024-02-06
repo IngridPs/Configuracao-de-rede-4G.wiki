@@ -15,3 +15,5 @@ Abaixo, segue links para tutoriais de criação de APN em diferentes dispositivo
 * [Android](https://ajuda.veek.com.br/portal/pt-br/kb/articles/como-configurar-a-apn-do-meu-android-12-5-2022)
 * [Samsung](https://ajuda.veek.com.br/portal/pt-br/kb/articles/como-configurar-a-apn-do-meu-samsung)
 * [Xiaomi](https://ajuda.veek.com.br/portal/pt-br/kb/articles/como-configurar-a-apn-do-meu-xiaomi)
+
+Após a criação da APN, verifique se a APN criada está ativa (caso não esteja, clique sobre o nome da APN para ativá-la) e prossiga para o [último passo](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Execu%C3%A7%C3%A3o-dos-bin%C3%A1rios-utilizando-a-rede-configurada-pelo-srsRAN).
