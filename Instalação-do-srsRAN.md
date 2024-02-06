@@ -58,6 +58,6 @@ srsran_install_configs.sh user
 sudo ldconfig
 ```
 
-Feito isso, prossiga para o [próximo passo](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Configura%C3%A7%C3%A3o-do-srsepc-como-core-da-rede)
+Feito isso, prossiga para o [próximo passo](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Conhecendo-os-dados-utilizados-nas-pr%C3%B3ximas-configura%C3%A7%C3%B5es)
 
 
