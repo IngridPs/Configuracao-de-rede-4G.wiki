@@ -1,3 +1,7 @@
+O srsENB é um componente do srsRAN, que emula a funcionalidade de uma estação base LTE, conhecida como eNodeB (Evolved Node B).
+
+Para configurar o srsENB, você precisa editar os arquivos abaixo, que se encontram na pasta .config/srsran
+
 * enb.conf
 
   * Altere apenas o MCC e MNC, e adicione o endereço 127.0.1.100 no campo mme_adr
