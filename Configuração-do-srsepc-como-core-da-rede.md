@@ -40,7 +40,7 @@ Os arquivos descritos abaixo estão na pasta .config/srsran/
 ![image](https://github.com/IngridPs/Configuracao-de-rede-4G/assets/71459442/48994c20-c149-478e-836c-aba2fc4018fe)
 
 
-* epc.conf
+* epc.conf (MME)
 
   * No campo [mme]:
     * Insira o valor 0x0007 no campo tac
