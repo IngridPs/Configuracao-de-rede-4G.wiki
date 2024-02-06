@@ -29,4 +29,4 @@ Os arquivos descritos abaixo estão na pasta .config/srsran/
 ![image](https://github.com/IngridPs/Configuracao-de-rede-4G/assets/71459442/c7d2d280-39f4-412f-8241-bdc9ba08df55)
 
 
-[Próximo passo - configuração do srsUE](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Configura%C3%A7%C3%A3o-do-srsUE)
+[Próximo passo - configuração do srsUE](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Configura%C3%A7%C3%A3o-do-srsENB)
