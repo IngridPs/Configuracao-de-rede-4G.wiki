@@ -1,3 +1,5 @@
+O srsUE é um componente do software srsRAN, que emula o lado do equipamento do usuário (UE) de uma rede LTE, que em termos práticos seria o dispositivo móvel utilizado por um assinante.
+
 Para configurar o srsUE, você precisa editar o arquivo ue.conf, que se encontra na pasta .config/srsran/
 
 * ue.conf
