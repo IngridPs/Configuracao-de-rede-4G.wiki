@@ -1,3 +1,5 @@
+Para conectar o seu UE à rede, é necessária a criação de uma APN no seu dispositivo. Primeiramente, vamos a uma introdução que visa nos explicar o conceito de APN e sua função.
+
 ### Introdução
 
 APN, que significa "Access Point Name" (Nome do Ponto de Acesso), é um termo usado em telecomunicações, particularmente no contexto de redes de telefonia móvel. Ele se refere às configurações que um dispositivo móvel, utiliza para se conectar à Internet por meio de uma rede de telefonia móvel.
