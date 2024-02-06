@@ -21,6 +21,10 @@ No próximo passo, serão mencionadas siglas que podem não ser do seu conhecime
   * o "K" geralmente se refere à "Ki", que é a Chave de Autenticação Individual. Esta é uma chave secreta utilizada para autenticar o assinante na rede de telefonia móvel. O Ki é um número secreto que é usado em conjunto com o IMSI (Identidade Internacional do Assinante Móvel) para identificar e autenticar um assinante na rede.
   * Exemplo de K: 82E9053A1882085FF2C020359938DAE9
 
+* OPc
+  * O OPc (Operator variant algorithm Configuration) é um valor derivado usado em redes de telefonia móvel como parte do processo de autenticação e criptografia. Ele é gerado a partir da chave de autenticação original OP (Operator Personalization) e é usado em conjunto com a chave de autenticação individual Ki para autenticar um assinante na rede.
+  * Exemplo de OPc: BFD5771AAF4F6728E9BC6EF2C2533BDB
+
 ### Configuração dos arquivos do srsRAN
 
 Para configurar o srsepc como core da sua rede, você precisará editar alguns parâmetros dos arquivos do srsRAN, de acordo com as especificações do seu cartão SIM e seu UE. Abaixo, descreveremos o nome de cada arquivo e o que deve ser modificado.
