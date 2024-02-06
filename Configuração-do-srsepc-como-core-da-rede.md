@@ -3,7 +3,7 @@
 O core de uma rede se refere à parte central da infraestrutura de rede que desempenha um papel crítico na roteamento, comutação e encaminhamento de dados. 
 Nesse contexto, o SRS EPC (Evolved Packet Core) é um componente essencial em uma rede 4G (LTE) que desempenha um papel fundamental na gestão do tráfego de dados, voz e outros serviços. No contexto do srsRAN, você pode configurar o srsEPC como o núcleo (core) da sua rede 4G para fornecer as funcionalidades principais do EPC.
 
-### Conhecendo os dados do cartão SIM
+### Conhecendo os dados utilizados nas próximas configurações
 
 No próximo passo, serão mencionadas siglas que podem não ser do seu conhecimento. Por esse motivo, esta sessão é dedicada à explicação dos dados do cartão SIM que serão utilizados nessas configurações, além de contem exemplos para que você saiba identificá-los.
 
@@ -24,6 +24,12 @@ No próximo passo, serão mencionadas siglas que podem não ser do seu conhecime
 * OPc
   * O OPc (Operator variant algorithm Configuration) é um valor derivado usado em redes de telefonia móvel como parte do processo de autenticação e criptografia. Ele é gerado a partir da chave de autenticação original OP (Operator Personalization) e é usado em conjunto com a chave de autenticação individual Ki para autenticar um assinante na rede.
   * Exemplo de OPc: BFD5771AAF4F6728E9BC6EF2C2533BDB
+
+* IMEI
+  * O IMEI (International Mobile Equipment Identity) é um número único que identifica cada dispositivo móvel, como um smartphone ou tablet, que utiliza redes celulares. Cada aparelho possui um IMEI exclusivo, que é utilizado globalmente para identificar o dispositivo. O IMEI geralmente consiste em 15 dígitos e é atribuído pelo fabricante do dispositivo.
+  * Exemplo de IMEI: 86 543210 987654 3
+
+Agora, podemos iniciar as configurações dos arquivos.
 
 ### Configuração dos arquivos do srsRAN
 
