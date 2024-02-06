@@ -12,4 +12,4 @@ Para configurar o srsUE, você precisa editar o arquivo ue.conf, que se encontra
 
 ![image](https://github.com/IngridPs/Configuracao-de-rede-4G/assets/71459442/a0c25fcf-0f61-42a3-b5bd-66ca6d3ea5e9)
 
-[Próximo passo - configuração dao srsENB](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Configura%C3%A7%C3%A3o-do-srsENB)
+[Próximo passo - configuração do srsENB](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Configura%C3%A7%C3%A3o-do-srsENB)
