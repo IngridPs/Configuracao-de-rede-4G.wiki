@@ -17,6 +17,7 @@ Nosso tutorial é dividido em várias etapas principais:
 * [Configuração do SIM Card](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Configura%C3%A7%C3%A3o-do-SIM-card)
 * [Instalação do driver do USRP](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Instala%C3%A7%C3%A3o-do-driver-do-USRP)
 * [Instalação do srsRAN_4G](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Instala%C3%A7%C3%A3o-do-srsRAN)
+* [Conhecendo os dados que serão utilizados nas próximas configurações](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Conhecendo-os-dados-utilizados-nas-pr%C3%B3ximas-configura%C3%A7%C3%B5es)
 * [Configuração do srsepc como core da rede](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Configura%C3%A7%C3%A3o-do-srsepc-como-core-da-rede)
 * [Criação de máscara para usar a rede](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Cria%C3%A7%C3%A3o-de-m%C3%A1scara-para-usar-a-rede)
 * [Criação de APN](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Cria%C3%A7%C3%A3o-de-APN)
