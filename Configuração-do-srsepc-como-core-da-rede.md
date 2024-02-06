@@ -15,7 +15,6 @@ Os arquivos descritos abaixo estão na pasta .config/srsran/
   * 4° parâmetro: K do seu cartão SIM
   * 6° parâmetro: Opc do seu cartão SIM
  
-![Captura de tela de 2024-02-05 17-28-58](https://github.com/IngridPs/Configuracao-de-rede-4G/assets/71459442/66e95b0b-290d-401a-b06e-d0b629288eb1)
 ![image](https://github.com/IngridPs/Configuracao-de-rede-4G/assets/71459442/48994c20-c149-478e-836c-aba2fc4018fe)
 
 
