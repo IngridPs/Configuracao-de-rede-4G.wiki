@@ -1,3 +1,5 @@
+Para configurar o srsUE, você precisa editar o arquivo ue.conf, que se encontra na pasta .config/srsran/
+
 * ue.conf
 
   * No campo [usim], altere as informações: IMSI, K, Opc, e adicione o imei do slot no qual foi inserido o cartão SIM no seu UE.
