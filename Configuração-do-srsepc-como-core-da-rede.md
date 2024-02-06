@@ -34,8 +34,8 @@ Os arquivos descritos abaixo estão na pasta .config/srsran/
 * user_db.csv (HSS)
 
   * 3° parâmetro: IMSI do seu cartão SIM
-  * 4° parâmetro: K (informação do cartão SIM)
-  * 6° parâmetro: Opc (informação do cartão SIM)
+  * 4° parâmetro: K do seu cartão SIM
+  * 6° parâmetro: Opc do seu cartão SIM
  
 ![image](https://github.com/IngridPs/Configuracao-de-rede-4G/assets/71459442/48994c20-c149-478e-836c-aba2fc4018fe)
 
