@@ -9,3 +9,5 @@ Neste guia, utilizamos as seguintes ferramentas:
 * Smartphone Motorola Mogo G
 * Cartão SIM Open Cells
 * Antenas de RF
+
+[Próximo passo](https://github.com/IngridPs/Configuracao-de-rede-4G/wiki/Configura%C3%A7%C3%A3o-do-cart%C3%A3o-SIM)
